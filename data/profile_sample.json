@@ -1,0 +1,229 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23001255,
+     "name": "FLOATY TIME"
+    },
+    {
+     "id": 23001256,
+     "name": "SHINING STARR OF FRIENDSHIP AND JUSTICE"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1255,
+   "hyperCharges": [
+    {
+     "id": 23001284,
+     "name": "STARR NOVA: THE HYPERCHARGE"
+    }
+   ],
+   "id": 16000105,
+   "maxWinStreak": 15,
+   "name": "STARR NOVA",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29001599,
+    "name": "STARR NOVA"
+   },
+   "starPowers": [
+    {
+     "id": 23001253,
+     "name": "POWER LEVEL: MAXIMUM"
+    },
+    {
+     "id": 23001254,
+     "name": "MYSTICAL STARR TECHNIQUE"
+    }
+   ],
+   "trophies": 1234
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000254,
+     "name": "PHASE SHIFTER"
+    },
+    {
+     "id": 23000311,
+     "name": "SNEAKY SNEAKERS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 2005,
+   "hyperCharges": [
+    {
+     "id": 23000689,
+     "name": "UNLIMITED ENERGY"
+    }
+   ],
+   "id": 16000032,
+   "maxWinStreak": 14,
+   "name": "MAX",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29001821,
+    "name": "XENOMECH MAX"
+   },
+   "starPowers": [
+    {
+     "id": 23000210,
+     "name": "SUPER CHARGED"
+    },
+    {
+     "id": 23000211,
+     "name": "RUN N GUN"
+    }
+   ],
+   "trophies": 2000
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 6,
+   "gadgets": [
+    {
+     "id": 23000529,
+     "name": "PRANKSTER'S SURPRISE"
+    },
+    {
+     "id": 23000530,
+     "name": "CANDY BEANS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000017,
+     "level": 3,
+     "name": "GADGET COOLDOWN"
+    }
+   ],
+   "highestTrophies": 2007,
+   "hyperCharges": [
+    {
+     "id": 23000900,
+     "name": "CRUNCHY, CHEWY, GOOEY"
+    }
+   ],
+   "id": 16000063,
+   "maxWinStreak": 23,
+   "name": "CHESTER",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29000807,
+    "name": "LOKI CHESTER"
+   },
+   "starPowers": [
+    {
+     "id": 23000527,
+     "name": "SINGLE BELL'O'MANIA"
+    },
+    {
+     "id": 23000528,
+     "name": "JESTER'S PRIVILEGE"
+    }
+   ],
+   "trophies": 2007
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
