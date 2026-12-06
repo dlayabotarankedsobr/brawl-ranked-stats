@@ -1,0 +1,249 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000261,
+     "name": "ACTIVE NOISE CANCELING"
+    },
+    {
+     "id": 23000351,
+     "name": "IRRESISTIBLE ATTRACTION"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000017,
+     "level": 3,
+     "name": "GADGET COOLDOWN"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1120,
+   "hyperCharges": [
+    {
+     "id": 23000758,
+     "name": "SEISMIC SMASH"
+    }
+   ],
+   "id": 16000020,
+   "maxWinStreak": 9,
+   "name": "FRANK",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000619,
+    "name": "SPIRIT KNIGHT FRANK"
+   },
+   "starPowers": [
+    {
+     "id": 23000104,
+     "name": "POWER GRAB"
+    },
+    {
+     "id": 23000153,
+     "name": "SPONGE"
+    }
+   ],
+   "trophies": 1114
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 3,
+   "gadgets": [
+    {
+     "id": 23000834,
+     "name": "LONGARMS"
+    },
+    {
+     "id": 23000835,
+     "name": "JUMP SCARE"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000017,
+     "level": 3,
+     "name": "GADGET COOLDOWN"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1393,
+   "hyperCharges": [
+    {
+     "id": 23000979,
+     "name": "THE FRIGHTENER"
+    }
+   ],
+   "id": 16000086,
+   "maxWinStreak": 9,
+   "name": "SHADE",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29001023,
+    "name": "SHADE"
+   },
+   "starPowers": [
+    {
+     "id": 23000832,
+     "name": "SPOOKY SPEEDSTER"
+    },
+    {
+     "id": 23000833,
+     "name": "HARDENED HOODIE"
+    }
+   ],
+   "trophies": 1392
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 26,
+   "gadgets": [
+    {
+     "id": 23000529,
+     "name": "PRANKSTER'S SURPRISE"
+    },
+    {
+     "id": 23000530,
+     "name": "CANDY BEANS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1316,
+   "hyperCharges": [
+    {
+     "id": 23000900,
+     "name": "CRUNCHY, CHEWY, GOOEY"
+    }
+   ],
+   "id": 16000063,
+   "maxWinStreak": 26,
+   "name": "CHESTER",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000609,
+    "name": "DARK CHESTER"
+   },
+   "starPowers": [
+    {
+     "id": 23000527,
+     "name": "SINGLE BELL'O'MANIA"
+    },
+    {
+     "id": 23000528,
+     "name": "JESTER'S PRIVILEGE"
+    }
+   ],
+   "trophies": 1316
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
