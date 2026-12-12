@@ -1,0 +1,254 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000268,
+     "name": "AUTO AIMER"
+    },
+    {
+     "id": 23000291,
+     "name": "HOMEMADE RECIPE"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000017,
+     "level": 3,
+     "name": "GADGET COOLDOWN"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 2184,
+   "hyperCharges": [
+    {
+     "id": 23000777,
+     "name": "BOPPIN'"
+    }
+   ],
+   "id": 16000015,
+   "maxWinStreak": 16,
+   "name": "PIPER",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29000381,
+    "name": "LUNAR PIPER"
+   },
+   "starPowers": [
+    {
+     "id": 23000091,
+     "name": "AMBUSH"
+    },
+    {
+     "id": 23000152,
+     "name": "SNAPPY SNIPING"
+    }
+   ],
+   "trophies": 2170
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 3,
+   "gadgets": [
+    {
+     "id": 23000248,
+     "name": "SALTY BARREL"
+    },
+    {
+     "id": 23000287,
+     "name": "TRUSTY SPYGLASS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1600,
+   "hyperCharges": [
+    {
+     "id": 23000861,
+     "name": "NEW LOBBER"
+    }
+   ],
+   "id": 16000019,
+   "maxWinStreak": 9,
+   "name": "PENNY",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29001365,
+    "name": "ARCHER QUEEN PENNY"
+   },
+   "starPowers": [
+    {
+     "id": 23000099,
+     "name": "HEAVY COFFERS"
+    },
+    {
+     "id": 23000142,
+     "name": "MASTER BLASTER"
+    }
+   ],
+   "trophies": 1600
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 5,
+   "gadgets": [
+    {
+     "id": 23000257,
+     "name": "PULSE MODULATOR"
+    },
+    {
+     "id": 23000404,
+     "name": "SCRAPSUCKER"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000016,
+     "level": 3,
+     "name": "SUPER TURRET"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 2082,
+   "hyperCharges": [
+    {
+     "id": 23000898,
+     "name": "MAMA'S LOVE"
+    }
+   ],
+   "id": 16000016,
+   "maxWinStreak": 11,
+   "name": "PAM",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29000354,
+    "name": "EVIL QUEEN PAM"
+   },
+   "starPowers": [
+    {
+     "id": 23000092,
+     "name": "MAMA'S HUG"
+    },
+    {
+     "id": 23000139,
+     "name": "MAMA'S SQUEEZE"
+    }
+   ],
+   "trophies": 2082
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
