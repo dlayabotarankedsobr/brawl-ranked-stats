@@ -1,0 +1,219 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 4,
+   "gadgets": [
+    {
+     "id": 23000917,
+     "name": "BACK TO THE FINXTURE"
+    },
+    {
+     "id": 23000918,
+     "name": "NO ESCAPE"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 563,
+   "hyperCharges": [
+    {
+     "id": 23001051,
+     "name": "TEMPORAL TRAVELING"
+    }
+   ],
+   "id": 16000092,
+   "maxWinStreak": 16,
+   "name": "FINX",
+   "power": 11,
+   "prestigeLevel": 0,
+   "rank": 3,
+   "skin": {
+    "id": 29001095,
+    "name": "FINX"
+   },
+   "starPowers": [
+    {
+     "id": 23000915,
+     "name": "HIEROGLYPH HALT"
+    },
+    {
+     "id": 23000916,
+     "name": "PRIMER"
+    }
+   ],
+   "trophies": 563
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 8,
+   "gadgets": [
+    {
+     "id": 23000286,
+     "name": "SLOWING TOXIN"
+    },
+    {
+     "id": 23000243,
+     "name": "INSTAPOISON"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1005,
+   "hyperCharges": [
+    {
+     "id": 23000650,
+     "name": "UTILITY KNIVES"
+    }
+   ],
+   "id": 16000012,
+   "maxWinStreak": 16,
+   "name": "CROW",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000561,
+    "name": "CROWBONE"
+   },
+   "starPowers": [
+    {
+     "id": 23000088,
+     "name": "EXTRA TOXIC"
+    },
+    {
+     "id": 23000143,
+     "name": "CARRION CROW"
+    }
+   ],
+   "trophies": 1005
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": false
+   },
+   "currentWinStreak": 3,
+   "gadgets": [
+    {
+     "id": 23000265,
+     "name": "COMBO SPINNER"
+    },
+    {
+     "id": 23000290,
+     "name": "CREATURE OF THE NIGHT"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1261,
+   "hyperCharges": [
+    {
+     "id": 23000819,
+     "name": "BLOOD BOOMERANG"
+    }
+   ],
+   "id": 16000011,
+   "maxWinStreak": 24,
+   "name": "MORTIS",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000063,
+    "name": "TOP HAT MORTIS"
+   },
+   "starPowers": [
+    {
+     "id": 23000087,
+     "name": "CREEPY HARVEST"
+    },
+    {
+     "id": 23000154,
+     "name": "COILED SNAKE"
+    }
+   ],
+   "trophies": 1261
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
