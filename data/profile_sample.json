@@ -1,0 +1,234 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000272,
+     "name": "T-BONE MISSILE"
+    },
+    {
+     "id": 23000310,
+     "name": "STOMPER"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000017,
+     "level": 3,
+     "name": "GADGET COOLDOWN"
+    },
+    {
+     "id": 62000001,
+     "level": 3,
+     "name": "HEALTH"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1113,
+   "hyperCharges": [
+    {
+     "id": 23000616,
+     "name": "JAWS OF STEEL"
+    }
+   ],
+   "id": 16000002,
+   "maxWinStreak": 6,
+   "name": "BULL",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29001230,
+    "name": "HELLBULL"
+   },
+   "starPowers": [
+    {
+     "id": 23000078,
+     "name": "BERSERKER"
+    },
+    {
+     "id": 23000137,
+     "name": "TOUGH GUY"
+    }
+   ],
+   "trophies": 1107
+  },
+  {
+   "buffies": {
+    "gadget": true,
+    "hyperCharge": true,
+    "starPower": true
+   },
+   "currentWinStreak": 1,
+   "gadgets": [
+    {
+     "id": 23000255,
+     "name": "FAST FORWARD"
+    },
+    {
+     "id": 23000288,
+     "name": "CLAY PIGEONS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 2010,
+   "hyperCharges": [
+    {
+     "id": 23000613,
+     "name": "DOUBLE BARREL"
+    }
+   ],
+   "id": 16000000,
+   "maxWinStreak": 11,
+   "name": "SHELLY",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29000785,
+    "name": "SHELLY DANCER IRIS"
+   },
+   "starPowers": [
+    {
+     "id": 23000076,
+     "name": "SHELL SHOCK"
+    },
+    {
+     "id": 23000135,
+     "name": "BAND-AID"
+    }
+   ],
+   "trophies": 2010
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000529,
+     "name": "PRANKSTER'S SURPRISE"
+    },
+    {
+     "id": 23000530,
+     "name": "CANDY BEANS"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1108,
+   "hyperCharges": [
+    {
+     "id": 23000900,
+     "name": "CRUNCHY, CHEWY, GOOEY"
+    }
+   ],
+   "id": 16000063,
+   "maxWinStreak": 7,
+   "name": "CHESTER",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000807,
+    "name": "LOKI CHESTER"
+   },
+   "starPowers": [
+    {
+     "id": 23000527,
+     "name": "SINGLE BELL'O'MANIA"
+    },
+    {
+     "id": 23000528,
+     "name": "JESTER'S PRIVILEGE"
+    }
+   ],
+   "trophies": 1102
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
