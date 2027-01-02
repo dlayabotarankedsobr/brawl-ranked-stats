@@ -1,0 +1,234 @@
+{
+ "brawlers": [
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 0,
+   "gadgets": [
+    {
+     "id": 23000266,
+     "name": "PSYCHIC ENHANCER"
+    },
+    {
+     "id": 23000356,
+     "name": "SUPPORT FROM BEYOND"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000000,
+     "level": 3,
+     "name": "SPEED"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 2243,
+   "hyperCharges": [
+    {
+     "id": 23000824,
+     "name": "SUPERMASSIVE"
+    }
+   ],
+   "id": 16000017,
+   "maxWinStreak": 36,
+   "name": "TARA",
+   "power": 11,
+   "prestigeLevel": 2,
+   "rank": 6,
+   "skin": {
+    "id": 29000282,
+    "name": "MISFORTUNE TARA"
+   },
+   "starPowers": [
+    {
+     "id": 23000093,
+     "name": "BLACK PORTAL"
+    },
+    {
+     "id": 23000160,
+     "name": "HEALING SHADE"
+    }
+   ],
+   "trophies": 2231
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 2,
+   "gadgets": [
+    {
+     "id": 23000454,
+     "name": "GOTTA GO!"
+    },
+    {
+     "id": 23000455,
+     "name": "MOTHERLY LOVE"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    },
+    {
+     "id": 62000005,
+     "level": 3,
+     "name": "RELOAD SPEED"
+    },
+    {
+     "id": 62000015,
+     "level": 3,
+     "name": "QUADRUPLETS"
+    }
+   ],
+   "highestTrophies": 1614,
+   "hyperCharges": [
+    {
+     "id": 23000892,
+     "name": "GENERATIONS"
+    }
+   ],
+   "id": 16000056,
+   "maxWinStreak": 26,
+   "name": "EVE",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29000478,
+    "name": "SPIKY EVE"
+   },
+   "starPowers": [
+    {
+     "id": 23000452,
+     "name": "UNNATURAL ORDER"
+    },
+    {
+     "id": 23000453,
+     "name": "HAPPY SURPRISE"
+    }
+   ],
+   "trophies": 1614
+  },
+  {
+   "buffies": {
+    "gadget": false,
+    "hyperCharge": false,
+    "starPower": false
+   },
+   "currentWinStreak": 1,
+   "gadgets": [
+    {
+     "id": 23000877,
+     "name": "MANSIONS OF MEEPLE"
+    },
+    {
+     "id": 23000878,
+     "name": "RAGEQUIT"
+    }
+   ],
+   "gears": [
+    {
+     "id": 62000002,
+     "level": 3,
+     "name": "DAMAGE"
+    },
+    {
+     "id": 62000003,
+     "level": 3,
+     "name": "VISION"
+    },
+    {
+     "id": 62000004,
+     "level": 3,
+     "name": "SHIELD"
+    }
+   ],
+   "highestTrophies": 1519,
+   "hyperCharges": [
+    {
+     "id": 23001055,
+     "name": "THE LAST RULEBENDER"
+    }
+   ],
+   "id": 16000089,
+   "maxWinStreak": 28,
+   "name": "MEEPLE",
+   "power": 11,
+   "prestigeLevel": 1,
+   "rank": 5,
+   "skin": {
+    "id": 29001106,
+    "name": "MYSTIC MEEPLE"
+   },
+   "starPowers": [
+    {
+     "id": 23000875,
+     "name": "DO NOT PASS GO"
+    },
+    {
+     "id": 23000876,
+     "name": "RULE BENDING"
+    }
+   ],
+   "trophies": 1512
+  }
+ ],
+ "keys": [
+  "3vs3Victories",
+  "bestRoboRumbleTime",
+  "bestTimeAsBigBrawler",
+  "brawlers",
+  "club",
+  "duoVictories",
+  "expLevel",
+  "expPoints",
+  "fame",
+  "fameTierName",
+  "highestAllTimeRankedElo",
+  "highestAllTimeRankedRank",
+  "highestAllTimeRankedRankName",
+  "highestSeasonRankedElo",
+  "highestSeasonRankedRank",
+  "highestSeasonRankedRankName",
+  "highestTrophies",
+  "icon",
+  "isQualifiedFromChampionshipChallenge",
+  "name",
+  "nameColor",
+  "rankedElo",
+  "rankedRank",
+  "rankedRankName",
+  "rankedSeasonId",
+  "soloVictories",
+  "tag",
+  "totalPrestigeLevel",
+  "trophies"
+ ]
+}
